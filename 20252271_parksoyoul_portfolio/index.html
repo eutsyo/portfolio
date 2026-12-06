@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#home" class="logo">PORTFOLIO</a>
+
+     <nav class="navbar">
+        <button class="hamburger" id="hamburger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+      <ul class="menu" id="menu">
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+     </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="hero-small">UX UI DESIGNER PORTFOLIO</p>
+                <h1 class="hero-big">사람의 흐름을 보고<br>더 쉬운 경험을 설계하는<br>박소율입니다.
+                </h1>
+                <p class="hero-add">서비스디자인공학과 경영학을 함께 공부하며 문제를 찾고, 정리하고, 화면으로 풀어냅니다.</p>
+                <a href="#projects" class="projects-btn">작업 보러 가기</a>
+                <div class="arrow">↓</div>
+            </div>
+
+            <img src="./images/profile.jpg" alt="프로필사진" class="hero-img">
+        </section>
+
+        <section id="about" class="about">
+            <h2 class="title">About</h2>
+
+            <div class="about-boxs">
+
+                <div class="about-first">
+                    <h3>안녕하세요, 박소율입니다.</h3>
+                    <p>창의융합학부로 입학해 디자인과에서 시각 디자인의 기초를 배웠고, 지금은 서비스디자인공학과를 주전공으로, 경영학과를 복수전공으로 공부하고 있습니다.</p>
+                    <p>사람들이 일상에서 부딪히는 불편을 관찰하고 리서치로 원인을 짚어, 누구나 어렵지 않게 쓸 수 있는 경험으로 만드는 UX를 지향합니다.</p>
+                </div>
+
+                <div class="about-tab">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="edu">학력</button>
+                        <button class="tab-btn" data-tab="act">활동</button>
+                    </div>
+
+                    <div class="panel active" id="edu">
+                        <ul>
+                            <li>2025.03 성신여자대학교 창의융합학부 입학</li>
+                            <li>2026.03 성신여자대학교 디자인과 진학</li>
+                            <li>2026.09 서비스디자인공학과 전과 · 경영학과 복수전공</li>
+                        </ul>
+                    </div>
+
+                    <div class="panel" id="act">
+                        <ul>
+                            <li>2025.03 ~ 2026.03 문화예술기획동아리 Le-d 수료</li>
+                            <li>2026.03 ~ 대학생 자기개발 소모임 120%</li>
+                            <li>2026.05 네이버 웨일 캠퍼스 크루 지원 영상 제작</li>
+                            <li>2026.07 대전 디자인어워드 공모전 출품</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2 class="title">Skills</h2>
+            <p class="subtext"><b>Available Tools</b></p>
+
+            <ul class="skill-list">
+                <li class="skill-card">
+                    <h3>Figma</h3>
+                    <p>와이어프레임, UI 디자인, 프로토타입</p>
+                </li>
+                <li class="skill-card">
+                    <h3>Illustrator</h3>
+                    <p>그래픽, 인포그래픽, 판넬 · 굿즈 디자인</p>
+                </li>
+                <li class="skill-card">
+                    <h3>Photoshop</h3>
+                    <p>이미지 보정, 목업 합성</p>
+                </li>
+                <li class="skill-card">
+                    <h3>After Effects</h3>
+                    <p>모션그래픽, 정보 영상, 앱 시연 영상</p>
+                </li>
+                <li class="skill-card">
+                    <h3>InDesign</h3>
+                    <p>아카이빙북 · 편집 디자인</p>
+                </li>
+                <li class="skill-card">
+                    <h3>HTML · CSS</h3>
+                    <p>반응형 웹페이지 제작</p>
+                </li>
+                <li class="skill-card">
+                    <h3>Fusion 360 · CAD</h3>
+                    <p>3D 모델링, 3D 프린팅 출력 설계</p>
+                </li>
+                <li class="skill-card">
+                    <h3>SketchUp</h3>
+                    <p>공간 · 전시 모델링</p>
+                </li>
+                <li class="skill-card">
+                    <h3>Notion</h3>
+                    <p>리서치 정리, 팀 협업 문서 관리</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2 class="title">Projects</h2>
+             <p class="subtext"><b>What I Do</b></p>
+
+            <div class="project-list">
+                <article class="project-card" data-aos="fade-up">
+                    <img src="./images/old-app.jpg" alt="웰체크앱">
+                    <div class="project-text">
+                        <p class="project-tag">UX/UI · 팀 프로젝트</p>
+                        <h3>고령자 만성질환 비대면 진료 앱 <br>리디자인 프로젝트</h3>
+                        <p>사용은 쉽게, 관리는 함께하는 개인 맞춤형 만성질환 케어를 목표로 웰체크 앱을 고령 사용자에 맞게 다시 설계했습니다.</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="./images/flowline-1.jpg" alt="플로우라인">
+                    <div class="project-text">
+                        <p class="project-tag">UX · 정보디자인 · 영상</p>
+                        <h3>FLOW LINE</h3>
+                        <p>엘리베이터 이용 데이터를 직접 조사해, 혼잡을 줄이는 정보 영상과 그래픽 유도선을 디자인했습니다.</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="./images/gapcheon.jpg" alt="갑천생태아카이빙북">
+                    <div class="project-text">
+                        <p class="project-tag">기획 · 편집디자인 · 공모전</p>
+                        <h3>Gapcheon Eco-Spectrum</h3>
+                        <p>대전 갑천의 생태 정보를 모아 시민이 쉽게 읽을 수 있는 아카이빙북과 패널로 만들었습니다.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="title-contact">Contact</h2>
+            <p class="subtextcon">문의가 있다면 여기로 연락주세요.</b></p>
+
+            <ul class="contact-list">
+                <li class="contact-card">
+                    <h3>Email</h3>
+                    <p>soyoulannie@gmail.com</p>
+                </li>
+                <li class="contact-card">
+                    <h3>Notion Portfolio</h3>
+                    <a href="https://app.notion.com/p/42100c514f60825da8be816da0efceaf">바로가기</a>
+                </li>
+                <li class="contact-card">
+                    <h3>Location</h3>
+                    <p>경기도 용인시</p>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <div class="footer">
+        <p><b>PARK SOYOUL | 2026 PORTFOLIO</b></p>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
